@@ -1,0 +1,142 @@
+
+.details-page {
+  min-height: 100vh;
+  padding: 50px 8%;
+  background-color: #f8f6ff;
+}
+
+.back-link {
+  display: inline-block;
+  color: #6c48bd;
+  text-decoration: none;
+  font-size: 16px;
+  margin-bottom: 35px;
+}
+
+.details-container {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.details-image {
+  width: 50%;
+}
+
+.details-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.details-content {
+  width: 50%;
+}
+
+.details-tag {
+  color: #7652c8;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.details-content h1 {
+  font-size: 32px;
+  color: #211936;
+  margin-bottom: 15px;
+}
+
+.details-rating {
+  color: #e5a400;
+  margin-bottom: 20px;
+}
+
+.details-content h2 {
+  color: #6c48bd;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.details-description {
+  color: #777;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.details-quantity {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.details-quantity button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: #eee9ff;
+  color: #6c48bd;
+  cursor: pointer;
+}
+
+.details-cart-btn {
+  background: #6c48bd;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.details-cart-btn:hover {
+  background: #49308a;
+}
+
+@media (max-width: 750px) {
+  .details-container {
+    flex-direction: column;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .details-image,
+  .details-content {
+    width: 100%;
+  }
+
+  .details-image img {
+    height: 280px;
+  }
+}
+@media (max-width: 600px) {
+  .details-container {
+    flex-direction: column;
+    padding: 20px;
+    gap: 25px;
+  }
+.details-image img {
+  width: 100%;
+  max-width: 350px;
+  height: 250px;
+  object-fit: cover;
+}
+
+  .details-container h1 {
+    font-size: 24px;
+  }
+
+  .details-container p {
+    font-size: 15px;
+  }
+
+  .details-cart-btn {
+    width: 100%;
+  }
+}

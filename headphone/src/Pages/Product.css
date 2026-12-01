@@ -1,0 +1,159 @@
+
+.products-page {
+  padding: 60px 7%;
+  background-color: #f8f6ff;
+  min-height: 100vh;
+}
+
+.products-page h1 {
+  text-align: center;
+  font-size: 38px;
+  color: #211936;
+  margin-bottom: 10px;
+}
+
+.products-subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 45px;
+  font-size: 16px;
+}
+
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.product-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-size: 17px;
+  color: #29213b;
+  margin-bottom: 12px;
+}
+
+.product-card p {
+  font-size: 21px;
+  font-weight: bold;
+  color: #6c48bd;
+  margin-bottom: 18px;
+}
+
+.product-card button {
+  background-color: #6c48bd;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.product-card button:hover {
+  background-color: #49308a;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 900px) {
+  .products-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .products-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.category-filter {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.category-filter button {
+  padding: 10px 24px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  background: white;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.category-filter button:hover {
+  border-color: #171717;
+}
+
+.category-filter button.active {
+  background: #171717;
+  color: white;
+  border-color: #171717;
+}
+.sort-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin: 20px 8%;
+}
+
+.sort-container label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.sort-container select {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  color: #222;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+}
+
+.sort-container select:focus {
+  border-color: #171717;
+}
+
+@media (max-width: 600px) {
+  .sort-container {
+    justify-content: center;
+    margin: 20px 10px;
+    flex-wrap: wrap;
+  }
+}
+.product-count {
+  margin: 20px 8%;
+  color: #777;
+  font-size: 14px;
+}

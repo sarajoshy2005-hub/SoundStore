@@ -1,0 +1,233 @@
+
+.home {
+  width: 100%;
+}
+
+
+.hero {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 60px 9%;
+  background: radial-gradient(circle at 75% 50%, #292044, #111116 55%, #09090d);
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.hero-tag {
+  display: inline-block;
+  color: #c5a8ff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  line-height: 1.12;
+  color: #ffffff;
+  margin-bottom: 24px;
+  letter-spacing: -2px;
+}
+
+.hero-description {
+  font-size: 17px;
+  color: #b8b4c4;
+  line-height: 1.8;
+  margin-bottom: 35px;
+  max-width: 450px;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 480px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: 0 20px 70px rgba(133, 91, 255, 0.25);
+  transition: transform 0.4s ease;
+}
+
+.hero-image img:hover {
+  transform: scale(1.04);
+}
+
+.shop-btn {
+  display: inline-block;
+  background: #8657e8;
+  color: white;
+  padding: 15px 35px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.shop-btn:hover {
+  background: #a17bff;
+  transform: translateY(-3px);
+}
+
+/* new arrivals */
+
+/* New Arrivals Section */
+
+.new-arrivals {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 80px 10%;
+  background-color: #ffffff;
+}
+
+.arrival-image {
+  width: 45%;
+}
+
+.arrival-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.arrival-content {
+  width: 45%;
+}
+
+.arrival-tag {
+  color: #7652c8;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.arrival-content h2 {
+  font-size: 38px;
+  color: #211936;
+  margin-bottom: 15px;
+}
+
+.arrival-content h3 {
+  font-size: 22px;
+  color: #514963;
+  margin-bottom: 15px;
+}
+
+.arrival-price {
+  font-size: 25px;
+  font-weight: bold;
+  color: #6c48bd;
+  margin-bottom: 25px;
+}
+
+.explore-btn {
+  display: inline-block;
+  background-color: #6c48bd;
+  color: white;
+  padding: 13px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  background-color: #49308a;
+  transform: translateY(-3px);
+}
+
+/* Home page mobile responsive */
+
+@media (max-width: 768px) {
+
+  /* Hero Section */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 6%;
+    gap: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    max-width: 380px;
+  }
+
+  /* New Arrivals */
+  .new-arrivals {
+    flex-direction: column;
+    gap: 30px;
+    padding: 45px 6%;
+    text-align: center;
+  }
+
+  .arrival-image,
+  .arrival-content {
+    width: 100%;
+  }
+
+  .arrival-image img {
+    height: 260px;
+  }
+
+  .arrival-content h2 {
+    font-size: 30px;
+  }
+
+  .arrival-content h3 {
+    font-size: 19px;
+  }
+
+  .arrival-price {
+    font-size: 22px;
+  }
+}
+
+/* Small Mobile Screens */
+
+@media (max-width: 480px) {
+
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-tag,
+  .arrival-tag {
+    font-size: 12px;
+  }
+
+  .shop-btn,
+  .explore-btn {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+
+  .arrival-image img {
+    height: 220px;
+  }
+}

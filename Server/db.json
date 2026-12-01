@@ -1,0 +1,53 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Sony WH-1000XM5",
+      "price": 299,
+      "category": "Wireless",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+    },
+    {
+      "id": "2",
+      "name": "Premium Wireless Headphone",
+      "price": 199,
+      "category": "Wireless",
+      "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=500"
+    },
+    {
+      "id": "3",
+      "name": "Studio Headphones",
+      "price": 159,
+      "category": "Studio",
+      "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=500"
+    },
+    {
+      "id": "4",
+      "name": "Bluetooth Headphones",
+      "price": 129,
+      "category": "Bluetooth",
+      "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500"
+    }
+  ],
+  "cart": {
+    "items": [
+      {
+        "id": "2",
+        "name": "Premium Wireless Headphone",
+        "price": 199,
+        "category": "Wireless",
+        "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=500",
+        "quantity": 2
+      },
+      {
+        "id": "3",
+        "name": "Studio Headphones",
+        "price": 159,
+        "category": "Studio",
+        "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=500",
+        "quantity": 3
+      }
+    ]
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}
